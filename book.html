@@ -1,0 +1,609 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gantavya Cottage | Shree Antu, Ilam, Nepal</title>
+    <meta name="description" content="Enjoy a peaceful stay at Gantavya Cottage in Shree Antu, Ilam. Discover beautiful sunrises, scenic tea gardens and relaxing accommodation.">
+    <meta name="theme-color" content="#542D35">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Flatpickr -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <!-- Tailwind Configuration -->
+    <script src="js/tailwind.config.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="siteHeader" class="site-header fixed inset-x-0 top-0 z-50">
+        <nav class="max-w-[1280px] mx-auto px-5 lg:px-8 h-[78px] flex items-center justify-between gap-6" aria-label="Main navigation">
+
+            <a href="#home" class="brand flex items-center gap-3 shrink-0" aria-label="Gantavya Cottage home">
+                <i class="fa-solid fa-mountain-sun text-3xl" aria-hidden="true"></i>
+                <div>
+                    <span class="font-heading text-[29px] font-bold leading-none block">Gantavya Cottage</span>
+                    <span class="block text-[9px] tracking-[.22em] uppercase mt-1.5">Shree Antu, Ilam</span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-7 text-[13px] font-semibold">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="rooms.html" class="nav-link">Rooms</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+            <a href="book.html" class="hidden lg:inline-flex items-center gap-3 bg-burgundy text-white hover:bg-[#683c45] px-5 py-3.5 text-[13px] font-bold transition-colors">
+                Book Your Stay
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+
+            <button id="menuToggle" type="button" class="lg:hidden p-2 text-xl" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-softwhite text-charcoal border-t border-champagne/50 px-5 py-5">
+            <div class="flex flex-col gap-4 font-semibold text-sm">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="book.html" class="bg-burgundy text-white px-5 py-3 text-center">Book Your Stay</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Page Banner -->
+        <section class="relative h-[260px] md:h-[320px] flex items-center justify-center text-white">
+            <img src="img/hero.jpg"
+                alt="Peaceful hill landscape"
+                class="absolute inset-0 w-full h-full object-cover">
+
+            <div class="absolute inset-0 bg-black/50"></div>
+
+            <div class="relative text-center px-5 pt-12">
+                <h1 class="font-heading text-5xl md:text-6xl mb-3">Book Your Stay</h1>
+
+                <nav aria-label="Breadcrumb" class="flex items-center justify-center gap-3 text-sm">
+                    <a href="index.html" class="hover:text-champagne">Home</a>
+                    <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    <span class="text-white/80">Book Your Stay</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="py-12 md:py-16">
+            <div class="max-w-[1280px] mx-auto px-5 lg:px-8">
+
+                <div class="max-w-2xl mb-8">
+                    <span class="text-[11px] uppercase tracking-[.18em] text-burgundy font-semibold">
+                        Reservations
+                    </span>
+
+                    <h2 class="font-heading text-4xl md:text-5xl leading-tight mt-2 mb-3">
+                        Plan Your Stay With Us
+                    </h2>
+
+                    <p class="text-sm text-charcoal/70 leading-relaxed">
+                        Complete the reservation enquiry form below. Our team will get in touch to confirm room availability, rates and your stay details.
+                    </p>
+                </div>
+
+                <div class="grid lg:grid-cols-[1fr_360px] gap-8 lg:gap-12 items-start">
+
+                    <!-- Booking Form -->
+                    <div class="border border-champagne/60 bg-softwhite p-5 md:p-8">
+
+                        <form action="#" method="POST">
+
+                            <!-- Stay Details -->
+                            <div class="mb-7">
+                                <h3 class="font-heading text-3xl mb-5">Stay Details</h3>
+
+                                <div class="grid sm:grid-cols-2 gap-5">
+
+                                    <!-- Check-in -->
+                                    <div>
+                                        <label for="checkIn" class="block text-xs font-semibold mb-2">
+                                            Check-in <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <div class="relative">
+                                            <input type="text" id="checkIn" name="check_in"
+                                                class="contact-control !pr-10"
+                                                placeholder="Select date" required>
+
+                                            <i class="fa-regular fa-calendar absolute right-4 top-1/2 -translate-y-1/2 text-burgundy pointer-events-none"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Check-out -->
+                                    <div>
+                                        <label for="checkOut" class="block text-xs font-semibold mb-2">
+                                            Check-out <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <div class="relative">
+                                            <input type="text" id="checkOut" name="check_out"
+                                                class="contact-control !pr-10"
+                                                placeholder="Select date" required>
+
+                                            <i class="fa-regular fa-calendar absolute right-4 top-1/2 -translate-y-1/2 text-burgundy pointer-events-none"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Adults -->
+                                    <div>
+                                        <label for="adults" class="block text-xs font-semibold mb-2">
+                                            Adults <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <div class="relative">
+                                            <select id="adults" name="adults"
+                                                    class="contact-control appearance-none !pr-10" required>
+                                                <option value="1">1 Adult</option>
+                                                <option value="2" selected>2 Adults</option>
+                                                <option value="3">3 Adults</option>
+                                                <option value="4">4 Adults</option>
+                                                <option value="5">5 Adults</option>
+                                                <option value="6">6 Adults</option>
+                                                <option value="7">7 Adults</option>
+                                                <option value="8">8 Adults</option>
+                                            </select>
+
+                                            <i class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-[10px] text-burgundy pointer-events-none"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Children -->
+                                    <div>
+                                        <label for="children" class="block text-xs font-semibold mb-2">
+                                            Children
+                                        </label>
+
+                                        <div class="relative">
+                                            <select id="children" name="children"
+                                                    class="contact-control appearance-none !pr-10">
+                                                <option value="0">No Children</option>
+                                                <option value="1">1 Child</option>
+                                                <option value="2">2 Children</option>
+                                                <option value="3">3 Children</option>
+                                                <option value="4">4 Children</option>
+                                            </select>
+
+                                            <i class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-[10px] text-burgundy pointer-events-none"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Room Type -->
+                                    <div>
+                                        <label for="roomType" class="block text-xs font-semibold mb-2">
+                                            Preferred Room
+                                        </label>
+
+                                        <div class="relative">
+                                            <select id="roomType" name="room_type"
+                                                    class="contact-control appearance-none !pr-10">
+                                                <option value="">Any Available Room</option>
+                                                <option value="deluxe-double">Deluxe Double Room</option>
+                                                <option value="twin">Twin Room</option>
+                                                <option value="family">Family Room</option>
+                                            </select>
+
+                                            <i class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-[10px] text-burgundy pointer-events-none"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Number of Rooms -->
+                                    <div>
+                                        <label for="roomCount" class="block text-xs font-semibold mb-2">
+                                            Number of Rooms <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <div class="relative">
+                                            <select id="roomCount" name="rooms"
+                                                    class="contact-control appearance-none !pr-10" required>
+                                                <option value="1">1 Room</option>
+                                                <option value="2">2 Rooms</option>
+                                                <option value="3">3 Rooms</option>
+                                                <option value="4">4 Rooms</option>
+                                                <option value="5">5 Rooms</option>
+                                            </select>
+
+                                            <i class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-[10px] text-burgundy pointer-events-none"></i>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Guest Information -->
+                            <div class="border-t border-champagne/60 pt-6 mb-7">
+                                <h3 class="font-heading text-3xl mb-5">Guest Information</h3>
+
+                                <div class="grid sm:grid-cols-2 gap-5">
+
+                                    <div>
+                                        <label for="firstName" class="block text-xs font-semibold mb-2">
+                                            First Name <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <input type="text" id="firstName" name="first_name"
+                                            class="contact-control"
+                                            placeholder="First name"
+                                            autocomplete="given-name" required>
+                                    </div>
+
+                                    <div>
+                                        <label for="lastName" class="block text-xs font-semibold mb-2">
+                                            Last Name <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <input type="text" id="lastName" name="last_name"
+                                            class="contact-control"
+                                            placeholder="Last name"
+                                            autocomplete="family-name" required>
+                                    </div>
+
+                                    <div>
+                                        <label for="email" class="block text-xs font-semibold mb-2">
+                                            Email Address
+                                        </label>
+
+                                        <input type="email" id="email" name="email"
+                                            class="contact-control"
+                                            placeholder="Your email address"
+                                            autocomplete="email">
+                                    </div>
+
+                                    <div>
+                                        <label for="phone" class="block text-xs font-semibold mb-2">
+                                            Phone Number <span class="text-terracotta">*</span>
+                                        </label>
+
+                                        <input type="tel" id="phone" name="phone"
+                                            class="contact-control"
+                                            placeholder="Including country code"
+                                            autocomplete="tel" required>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                            <!-- Additional Requirements -->
+                            <div class="border-t border-champagne/60 pt-6 mb-6">
+                                <h3 class="font-heading text-3xl mb-4">Additional Requirements</h3>
+
+                                <label for="message" class="block text-xs font-semibold mb-2">
+                                    Special Requests
+                                </label>
+
+                                <textarea id="message" name="message" rows="4"
+                                        class="contact-control resize-y"
+                                        placeholder="Meal preferences, arrival time or any other requirements..."></textarea>
+                            </div>
+
+                            <!-- Booking Notice -->
+                            <div class="bg-ivory border border-champagne/60 p-4 mb-6 flex items-start gap-3">
+                                <i class="fa-solid fa-circle-info text-burgundy mt-1"></i>
+
+                                <p class="text-xs text-charcoal/70 leading-relaxed">
+                                    Submitting this form does not confirm your reservation. Our team will contact you regarding availability, room rates and booking confirmation.
+                                </p>
+                            </div>
+
+                            <!-- Submit -->
+                            <button type="submit"
+                                    class="inline-flex items-center justify-center gap-3 bg-burgundy text-white px-7 py-4 text-sm font-semibold hover:bg-[#683c45] transition-colors">
+                                Send Booking Enquiry
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+
+                            <p class="text-xs text-charcoal/60 mt-3">
+                                Fields marked with * are required.
+                            </p>
+
+                        </form>
+                    </div>
+
+                    <!-- Booking Sidebar -->
+                    <aside class="lg:sticky lg:top-28 space-y-5">
+
+                        <!-- Property Information -->
+                        <div class="border border-champagne/60 bg-ivory">
+
+                            <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=85"
+                                alt="Illustrative cottage accommodation"
+                                class="w-full aspect-[16/10] object-cover">
+
+                            <div class="p-6">
+                                <h3 class="font-heading text-3xl mb-2">Gantavya Cottage</h3>
+
+                                <p class="flex items-start gap-2 text-xs text-charcoal/65 leading-relaxed mb-4">
+                                    <i class="fa-solid fa-location-dot text-burgundy mt-0.5"></i>
+                                    Shree Antu, Ilam, Koshi Province, Nepal
+                                </p>
+
+                                <div class="flex items-center gap-2 mb-5">
+                                    <i class="fa-solid fa-star text-terracotta text-sm"></i>
+                                    <span class="text-sm font-bold">4.3/5</span>
+                                    <span class="text-xs text-charcoal/60">Google Rating</span>
+                                </div>
+
+                                <div class="border-t border-champagne/70 pt-5 space-y-4">
+
+                                    <div class="flex items-center gap-3 text-sm">
+                                        <i class="fa-solid fa-bed text-burgundy w-5"></i>
+                                        <span>Comfortable Accommodation</span>
+                                    </div>
+
+                                    <div class="flex items-center gap-3 text-sm">
+                                        <i class="fa-solid fa-mountain-sun text-burgundy w-5"></i>
+                                        <span>Peaceful Surroundings</span>
+                                    </div>
+
+                                    <div class="flex items-center gap-3 text-sm">
+                                        <i class="fa-solid fa-people-roof text-burgundy w-5"></i>
+                                        <span>Family & Group Stays</span>
+                                    </div>
+
+                                    <div class="flex items-center gap-3 text-sm">
+                                        <i class="fa-solid fa-bell-concierge text-burgundy w-5"></i>
+                                        <span>Direct Reservation Assistance</span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Contact -->
+                        <div class="border border-champagne/60 bg-softwhite p-6">
+                            <h3 class="font-heading text-3xl mb-3">Need Assistance?</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-5">
+                                Contact us directly for room availability, group reservations or special requests.
+                            </p>
+
+                            <a href="tel:+9779862775563"
+                            class="flex items-center justify-center gap-3 border border-burgundy text-burgundy py-3.5 text-sm font-semibold hover:bg-burgundy hover:text-white transition-colors mb-3">
+                                <i class="fa-solid fa-phone text-xs"></i>
+                                +977 986-2775563
+                            </a>
+
+                            <a href="https://wa.me/9779862775563"
+                            target="_blank" rel="noopener noreferrer"
+                            class="flex items-center justify-center gap-3 bg-burgundy text-white py-3.5 text-sm font-semibold hover:bg-[#683c45] transition-colors">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                Enquire on WhatsApp
+                            </a>
+                        </div>
+
+                        <a href="rooms.html"
+                        class="flex items-center justify-center gap-2 text-sm font-semibold text-burgundy hover:underline">
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                            Back to Rooms
+                        </a>
+
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#352229] text-ivory">
+        <div class="max-w-[1280px] mx-auto px-5 lg:px-8">
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-[1.5fr_.8fr_1fr_1.2fr] gap-8 lg:gap-10 py-11">
+
+                <!-- Brand -->
+                <div>
+                    <a href="#home" class="inline-flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-mountain-sun text-3xl text-champagne"></i>
+
+                        <div>
+                            <span class="font-heading text-[28px] font-bold leading-none block">Gantavya Cottage</span>
+                            <span class="text-[9px] tracking-[.2em] uppercase text-champagne block mt-1.5">Shree Antu, Ilam</span>
+                        </div>
+                    </a>
+
+                    <p class="text-[13px] leading-[1.85] text-white/60 max-w-[280px]">
+                        A peaceful retreat in the hills of eastern Nepal. Beautiful surroundings, quiet mornings and a warm welcome await.
+                    </p>
+
+                    <div class="flex items-center gap-3 mt-5">
+                        <!-- Replace placeholders with actual social links -->
+                        <span class="w-9 h-9 border border-white/20 flex items-center justify-center text-white/50" title="Facebook profile not provided">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </span>
+
+                        <span class="w-9 h-9 border border-white/20 flex items-center justify-center text-white/50" title="Instagram profile not provided">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+
+                        <a href="https://wa.me/9779862775563"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="WhatsApp"
+                           class="w-9 h-9 border border-white/20 flex items-center justify-center hover:bg-champagne hover:text-burgundy transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h3 class="font-body text-[13px] font-bold text-white mb-5">Quick Links</h3>
+
+                    <ul class="space-y-3 text-xs text-white/65">
+                        <li><a href="#home" class="hover:text-white">Home</a></li>
+                        <li><a href="#about" class="hover:text-white">About Us</a></li>
+                        <li><a href="#rooms" class="hover:text-white">Our Rooms</a></li>
+                        <li><a href="#experiences" class="hover:text-white">Experiences</a></li>
+                        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Experiences -->
+                <div>
+                    <h3 class="font-body text-[13px] font-bold text-white mb-5">Discover Shree Antu</h3>
+
+                    <ul class="space-y-3 text-xs text-white/65">
+                        <li><a href="#experiences" class="hover:text-white">Sunrise Viewpoints</a></li>
+                        <li><a href="#experiences" class="hover:text-white">Antu Lake</a></li>
+                        <li><a href="#experiences" class="hover:text-white">Tea Garden Walks</a></li>
+                        <li><a href="#gallery" class="hover:text-white">Nature & Landscapes</a></li>
+                        <li><a href="#contact" class="hover:text-white">Getting Here</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-body text-[13px] font-bold text-white mb-5">Contact & Reservations</h3>
+
+                    <address class="not-italic space-y-4 text-xs text-white/65">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-champagne mt-1"></i>
+                            <span class="leading-relaxed">Shree Antu, Ilam, Koshi Province, Nepal</span>
+                        </div>
+
+                        <a href="tel:+9779862775563" class="flex items-center gap-3 hover:text-white">
+                            <i class="fa-solid fa-phone text-champagne"></i>
+                            +977 986-2775563
+                        </a>
+
+                        <a href="https://wa.me/9779862775563"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="flex items-center gap-3 hover:text-white">
+                            <i class="fa-brands fa-whatsapp text-champagne"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </address>
+
+                    <a href="#booking" class="inline-flex items-center gap-3 border border-champagne/60 text-champagne hover:bg-champagne hover:text-burgundy px-5 py-3 mt-5 text-xs font-bold transition-colors">
+                        Book Your Stay
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer bottom -->
+            <div class="border-t border-white/15 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-white/50">
+                <p>&copy; <span id="currentYear"></span> Gantavya Cottage. All rights reserved.</p>
+
+                <span>Shree Antu, Ilam, Nepal</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating actions -->
+    <div class="fixed bottom-5 right-5 md:bottom-6 md:right-6 z-40 flex flex-col items-center gap-3">
+
+        <button type="button" id="backToTop" aria-label="Back to top" title="Back to top"
+                class="w-10 h-10 rounded-full border border-champagne bg-softwhite text-burgundy hover:bg-burgundy hover:text-white flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-arrow-up text-sm"></i>
+        </button>
+
+        <a href="https://wa.me/9779862775563?text=Hello%20Gantavya%20Cottage%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay."
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Contact Gantavya Cottage on WhatsApp"
+           title="Chat on WhatsApp"
+           class="w-[52px] h-[52px] rounded-full bg-burgundy text-white hover:bg-[#683c45] flex items-center justify-center shadow-sm transition-colors">
+            <i class="fa-brands fa-whatsapp text-[27px]"></i>
+        </a>
+    </div>
+
+    <!-- Reservation dialog -->
+    <dialog id="reservationDialog" aria-labelledby="reservationTitle"
+            class="m-auto w-[calc(100%-32px)] max-w-[460px] max-h-[90vh] overflow-y-auto bg-softwhite text-charcoal p-6 md:p-7 border border-champagne">
+
+        <div class="flex items-start justify-between gap-4 mb-4">
+            <div>
+                <span class="text-[10px] uppercase tracking-[.2em] text-burgundy font-bold">Reservations</span>
+                <h2 id="reservationTitle" class="text-4xl mt-1">Plan Your Stay</h2>
+            </div>
+
+            <button type="button" data-close-dialog="reservationDialog" aria-label="Close reservation" class="p-2 text-lg text-charcoal/60 hover:text-burgundy">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <p class="text-xs text-charcoal/65 leading-relaxed mb-5">
+            Share your stay details with us to confirm room availability and rates.
+        </p>
+
+        <form id="reservationForm" class="space-y-4">
+
+            <div>
+                <label for="preferredRoom" class="block text-xs font-bold mb-2">Preferred Room</label>
+
+                <input type="text" id="preferredRoom" readonly class="w-full border border-champagne bg-ivory px-3 py-3 text-sm">
+            </div>
+
+            <div id="reservationSummary" class="bg-ivory border border-champagne/70 p-3 text-xs leading-[1.9]"></div>
+
+            <div>
+                <label for="guestName" class="block text-xs font-bold mb-2">Your Name</label>
+
+                <input type="text" id="guestName" required autocomplete="name" placeholder="Full name"
+                       class="w-full border border-champagne bg-transparent px-3 py-3 text-sm">
+            </div>
+
+            <div>
+                <label for="guestMessage" class="block text-xs font-bold mb-2">Additional Requirements</label>
+
+                <textarea id="guestMessage" rows="3" placeholder="Optional message"
+                          class="w-full border border-champagne bg-transparent px-3 py-3 text-sm resize-y"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-burgundy text-white py-3.5 text-xs font-bold hover:bg-[#683c45] transition-colors">
+                <i class="fa-brands fa-whatsapp text-lg mr-2"></i>
+                Continue on WhatsApp
+            </button>
+
+            <a href="tel:+9779862775563" class="block text-center text-xs text-burgundy hover:underline">
+                Or call +977 986-2775563
+            </a>
+        </form>
+    </dialog>
+
+    <!-- Gallery lightbox -->
+    <dialog id="galleryDialog" aria-label="Photograph preview" class="m-auto max-w-[92vw] max-h-[92vh] bg-transparent overflow-visible">
+
+        <button type="button" data-close-dialog="galleryDialog" aria-label="Close photograph" class="absolute -top-9 right-0 text-white text-xl">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <img id="galleryPreview" alt="" class="max-w-full max-h-[82vh] object-contain">
+    </dialog>
+
+    <!-- JavaScript libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>

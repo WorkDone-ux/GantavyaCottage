@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gantavya Cottage | Shree Antu, Ilam, Nepal</title>
+    <meta name="description" content="Enjoy a peaceful stay at Gantavya Cottage in Shree Antu, Ilam. Discover beautiful sunrises, scenic tea gardens and relaxing accommodation.">
+    <meta name="theme-color" content="#542D35">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Flatpickr -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+
+    <!-- Tailwind Configuration -->
+    <script src="js/tailwind.config.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="siteHeader" class="site-header fixed inset-x-0 top-0 z-50">
+        <nav class="max-w-[1280px] mx-auto px-5 lg:px-8 h-[78px] flex items-center justify-between gap-6" aria-label="Main navigation">
+
+            <a href="#home" class="brand flex items-center gap-3 shrink-0" aria-label="Gantavya Cottage home">
+                <i class="fa-solid fa-mountain-sun text-3xl" aria-hidden="true"></i>
+                <div>
+                    <span class="font-heading text-[29px] font-bold leading-none block">Gantavya Cottage</span>
+                    <span class="block text-[9px] tracking-[.22em] uppercase mt-1.5">Shree Antu, Ilam</span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-7 text-[13px] font-semibold">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="rooms.html" class="nav-link">Rooms</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+
+            <a href="book.html" class="hidden lg:inline-flex items-center gap-3 bg-burgundy text-white hover:bg-[#683c45] px-5 py-3.5 text-[13px] font-bold transition-colors">
+                Book Your Stay
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+
+            <button id="menuToggle" type="button" class="lg:hidden p-2 text-xl" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-softwhite text-charcoal border-t border-champagne/50 px-5 py-5">
+            <div class="flex flex-col gap-4 font-semibold text-sm">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="book.html" class="bg-burgundy text-white px-5 py-3 text-center">Book Your Stay</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="relative h-[260px] md:h-[320px] flex items-center justify-center text-white">
+            <img src="img/hero.jpg"
+                alt="Hotel hospitality"
+                class="absolute inset-0 w-full h-full object-cover">
+
+            <div class="absolute inset-0 bg-black/50"></div>
+
+            <div class="relative text-center px-5 pt-12">
+                <h1 class="font-heading text-5xl md:text-6xl mb-3">Our Services</h1>
+
+                <nav aria-label="Breadcrumb" class="flex items-center justify-center gap-3 text-sm">
+                    <a href="index.html" class="hover:text-champagne">Home</a>
+                    <i class="fa-solid fa-chevron-right text-[9px]"></i>
+                    <span class="text-white/80">Services</span>
+                </nav>
+            </div>
+        </section>
+
+        <!-- Services Introduction -->
+        <section class="py-12 md:py-16">
+            <div class="max-w-[1280px] mx-auto px-5 lg:px-8">
+
+                <div class="max-w-2xl mx-auto text-center mb-10">
+                    <span class="text-[11px] uppercase tracking-[.18em] text-burgundy font-semibold">
+                        Your Comfort Comes First
+                    </span>
+
+                    <h2 class="font-heading text-4xl md:text-5xl leading-tight mt-2 mb-4">
+                        Everything for a Comfortable Stay
+                    </h2>
+
+                    <p class="text-sm text-charcoal/70 leading-[1.85]">
+                        At Gantavya Cottage, we aim to make your visit to Shree Antu comfortable and memorable through welcoming hospitality, relaxing accommodation and thoughtful guest services.
+                    </p>
+                </div>
+
+                <!-- Services Grid -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Accommodation -->
+                    <article class="bg-softwhite border border-champagne/60" data-aos="fade-up">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85"
+                                alt="Comfortable guest accommodation"
+                                class="w-full aspect-[16/10] object-cover" loading="lazy">
+                        </div>
+
+                        <div class="p-6">
+                            <i class="fa-solid fa-bed text-2xl text-burgundy mb-3"></i>
+                            <h3 class="font-heading text-3xl mb-3">Accommodation</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-4">
+                                Relax in welcoming rooms designed for couples, families and friends visiting the peaceful hills of Ilam.
+                            </p>
+
+                            <a href="rooms.html" class="text-xs font-semibold text-burgundy hover:underline">
+                                Explore Rooms
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Food and Dining -->
+                    <article class="bg-softwhite border border-champagne/60" data-aos="fade-up">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1547573854-74d2a71d0826?auto=format&fit=crop&w=900&q=85"
+                                alt="Freshly prepared food"
+                                class="w-full aspect-[16/10] object-cover" loading="lazy">
+                        </div>
+
+                        <div class="p-6">
+                            <i class="fa-solid fa-utensils text-2xl text-burgundy mb-3"></i>
+                            <h3 class="font-heading text-3xl mb-3">Food & Dining</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-4">
+                                Enquire about meal options and enjoy the opportunity to discover local flavours during your stay.
+                            </p>
+
+                            <a href="contact.html" class="text-xs font-semibold text-burgundy hover:underline">
+                                Enquire Now
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Tea and Refreshments -->
+                    <article class="bg-softwhite border border-champagne/60" data-aos="fade-up">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85"
+                                alt="Freshly brewed tea"
+                                class="w-full aspect-[16/10] object-cover" loading="lazy">
+                        </div>
+
+                        <div class="p-6">
+                            <i class="fa-solid fa-mug-hot text-2xl text-burgundy mb-3"></i>
+                            <h3 class="font-heading text-3xl mb-3">Tea & Refreshments</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-4">
+                                Discover the rich tea culture of Ilam and enquire about refreshments to enjoy during your visit.
+                            </p>
+
+                            <a href="contact.html" class="text-xs font-semibold text-burgundy hover:underline">
+                                Enquire Now
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Family and Group Stays -->
+                    <article class="bg-softwhite border border-champagne/60" data-aos="fade-up">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=85"
+                                alt="Spacious guest accommodation"
+                                class="w-full aspect-[16/10] object-cover" loading="lazy">
+                        </div>
+
+                        <div class="p-6">
+                            <i class="fa-solid fa-people-group text-2xl text-burgundy mb-3"></i>
+                            <h3 class="font-heading text-3xl mb-3">Family & Group Stays</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-4">
+                                Planning a family holiday or a getaway with friends? Contact us to discuss suitable accommodation for your group.
+                            </p>
+
+                            <a href="rooms.html" class="text-xs font-semibold text-burgundy hover:underline">
+                                View Accommodation
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Local Experiences -->
+                    <article class="bg-softwhite border border-champagne/60" data-aos="fade-up">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=85"
+                                alt="Scenic hills and natural landscapes"
+                                class="w-full aspect-[16/10] object-cover" loading="lazy">
+                        </div>
+
+                        <div class="p-6">
+                            <i class="fa-solid fa-mountain-sun text-2xl text-burgundy mb-3"></i>
+                            <h3 class="font-heading text-3xl mb-3">Local Experiences</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-4">
+                                Discover sunrise viewpoints, tea gardens, peaceful lakes and the beautiful natural surroundings of Shree Antu.
+                            </p>
+
+                            <a href="experiences.html" class="text-xs font-semibold text-burgundy hover:underline">
+                                Discover Experiences
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Guest Assistance -->
+                    <article class="bg-softwhite border border-champagne/60" data-aos="fade-up">
+                        <div class="image-frame">
+                            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85"
+                                alt="Welcoming hotel surroundings"
+                                class="w-full aspect-[16/10] object-cover" loading="lazy">
+                        </div>
+
+                        <div class="p-6">
+                            <i class="fa-solid fa-bell-concierge text-2xl text-burgundy mb-3"></i>
+                            <h3 class="font-heading text-3xl mb-3">Guest Assistance</h3>
+
+                            <p class="text-sm text-charcoal/65 leading-relaxed mb-4">
+                                Get in touch with us for reservation enquiries, arrival information and questions about your upcoming stay.
+                            </p>
+
+                            <a href="contact.html" class="text-xs font-semibold text-burgundy hover:underline">
+                                Contact Us
+                                <i class="fa-solid fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities and Amenities -->
+        <section class="bg-ivory border-y border-champagne/60 py-12 md:py-14">
+            <div class="max-w-[1280px] mx-auto px-5 lg:px-8">
+
+                <div class="grid lg:grid-cols-[.8fr_1.2fr] gap-8 lg:gap-16 items-center">
+
+                    <div>
+                        <span class="text-[11px] uppercase tracking-[.18em] text-burgundy font-semibold">
+                            Facilities & Amenities
+                        </span>
+
+                        <h2 class="font-heading text-4xl md:text-5xl leading-tight mt-2 mb-4">
+                            The Little Things That Matter
+                        </h2>
+
+                        <p class="text-sm text-charcoal/65 leading-[1.85]">
+                            Enjoy a relaxing getaway with everyday comforts. Contact our team to confirm the facilities available during your stay.
+                        </p>
+                    </div>
+
+                    <!-- Sample Amenities -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-7">
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-wifi text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Wi-Fi Access</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-square-parking text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Parking</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-shower text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Hot Water</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-bed text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Comfortable Beds</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-utensils text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Dining Facilities</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-mountain-sun text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Scenic Surroundings</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-broom text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Housekeeping</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-people-roof text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Family Stays</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-bell-concierge text-xl text-burgundy w-7"></i>
+                            <span class="text-sm font-medium">Guest Support</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Reservation CTA -->
+        <section class="bg-burgundy text-white py-10 md:py-12">
+            <div class="max-w-[1280px] mx-auto px-5 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+
+                <div class="max-w-xl">
+                    <h2 class="font-heading text-4xl md:text-5xl mb-3">
+                        Planning Your Stay?
+                    </h2>
+
+                    <p class="text-sm text-white/75 leading-relaxed">
+                        Contact us for more information about our services, accommodation and reservation options.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <a href="rooms.html" class="bg-ivory text-burgundy px-6 py-3.5 text-xs font-semibold hover:bg-champagne transition-colors">
+                        Book Your Stay
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+
+                    <a href="https://wa.me/9779862775563" target="_blank" rel="noopener noreferrer"
+                    class="border border-white/60 text-white px-6 py-3.5 text-xs font-semibold hover:bg-white hover:text-burgundy transition-colors">
+                        <i class="fa-brands fa-whatsapp mr-2"></i>WhatsApp Us
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#352229] text-ivory">
+        <div class="max-w-[1280px] mx-auto px-5 lg:px-8">
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-[1.5fr_.8fr_1fr_1.2fr] gap-8 lg:gap-10 py-11">
+
+                <!-- Brand -->
+                <div>
+                    <a href="#home" class="inline-flex items-center gap-3 mb-4">
+                        <i class="fa-solid fa-mountain-sun text-3xl text-champagne"></i>
+
+                        <div>
+                            <span class="font-heading text-[28px] font-bold leading-none block">Gantavya Cottage</span>
+                            <span class="text-[9px] tracking-[.2em] uppercase text-champagne block mt-1.5">Shree Antu, Ilam</span>
+                        </div>
+                    </a>
+
+                    <p class="text-[13px] leading-[1.85] text-white/60 max-w-[280px]">
+                        A peaceful retreat in the hills of eastern Nepal. Beautiful surroundings, quiet mornings and a warm welcome await.
+                    </p>
+
+                    <div class="flex items-center gap-3 mt-5">
+                        <!-- Replace placeholders with actual social links -->
+                        <span class="w-9 h-9 border border-white/20 flex items-center justify-center text-white/50" title="Facebook profile not provided">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </span>
+
+                        <span class="w-9 h-9 border border-white/20 flex items-center justify-center text-white/50" title="Instagram profile not provided">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+
+                        <a href="https://wa.me/9779862775563"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="WhatsApp"
+                           class="w-9 h-9 border border-white/20 flex items-center justify-center hover:bg-champagne hover:text-burgundy transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h3 class="font-body text-[13px] font-bold text-white mb-5">Quick Links</h3>
+
+                    <ul class="space-y-3 text-xs text-white/65">
+                        <li><a href="#home" class="hover:text-white">Home</a></li>
+                        <li><a href="#about" class="hover:text-white">About Us</a></li>
+                        <li><a href="#rooms" class="hover:text-white">Our Rooms</a></li>
+                        <li><a href="#experiences" class="hover:text-white">Experiences</a></li>
+                        <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Experiences -->
+                <div>
+                    <h3 class="font-body text-[13px] font-bold text-white mb-5">Discover Shree Antu</h3>
+
+                    <ul class="space-y-3 text-xs text-white/65">
+                        <li><a href="#experiences" class="hover:text-white">Sunrise Viewpoints</a></li>
+                        <li><a href="#experiences" class="hover:text-white">Antu Lake</a></li>
+                        <li><a href="#experiences" class="hover:text-white">Tea Garden Walks</a></li>
+                        <li><a href="#gallery" class="hover:text-white">Nature & Landscapes</a></li>
+                        <li><a href="#contact" class="hover:text-white">Getting Here</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-body text-[13px] font-bold text-white mb-5">Contact & Reservations</h3>
+
+                    <address class="not-italic space-y-4 text-xs text-white/65">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-champagne mt-1"></i>
+                            <span class="leading-relaxed">Shree Antu, Ilam, Koshi Province, Nepal</span>
+                        </div>
+
+                        <a href="tel:+9779862775563" class="flex items-center gap-3 hover:text-white">
+                            <i class="fa-solid fa-phone text-champagne"></i>
+                            +977 986-2775563
+                        </a>
+
+                        <a href="https://wa.me/9779862775563"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="flex items-center gap-3 hover:text-white">
+                            <i class="fa-brands fa-whatsapp text-champagne"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </address>
+
+                    <a href="#booking" class="inline-flex items-center gap-3 border border-champagne/60 text-champagne hover:bg-champagne hover:text-burgundy px-5 py-3 mt-5 text-xs font-bold transition-colors">
+                        Book Your Stay
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer bottom -->
+            <div class="border-t border-white/15 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-white/50">
+                <p>&copy; <span id="currentYear"></span> Gantavya Cottage. All rights reserved.</p>
+
+                <span>Shree Antu, Ilam, Nepal</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating actions -->
+    <div class="fixed bottom-5 right-5 md:bottom-6 md:right-6 z-40 flex flex-col items-center gap-3">
+
+        <button type="button" id="backToTop" aria-label="Back to top" title="Back to top"
+                class="w-10 h-10 rounded-full border border-champagne bg-softwhite text-burgundy hover:bg-burgundy hover:text-white flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-arrow-up text-sm"></i>
+        </button>
+
+        <a href="https://wa.me/9779862775563?text=Hello%20Gantavya%20Cottage%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay."
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Contact Gantavya Cottage on WhatsApp"
+           title="Chat on WhatsApp"
+           class="w-[52px] h-[52px] rounded-full bg-burgundy text-white hover:bg-[#683c45] flex items-center justify-center shadow-sm transition-colors">
+            <i class="fa-brands fa-whatsapp text-[27px]"></i>
+        </a>
+    </div>
+
+    <!-- Reservation dialog -->
+    <dialog id="reservationDialog" aria-labelledby="reservationTitle"
+            class="m-auto w-[calc(100%-32px)] max-w-[460px] max-h-[90vh] overflow-y-auto bg-softwhite text-charcoal p-6 md:p-7 border border-champagne">
+
+        <div class="flex items-start justify-between gap-4 mb-4">
+            <div>
+                <span class="text-[10px] uppercase tracking-[.2em] text-burgundy font-bold">Reservations</span>
+                <h2 id="reservationTitle" class="text-4xl mt-1">Plan Your Stay</h2>
+            </div>
+
+            <button type="button" data-close-dialog="reservationDialog" aria-label="Close reservation" class="p-2 text-lg text-charcoal/60 hover:text-burgundy">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <p class="text-xs text-charcoal/65 leading-relaxed mb-5">
+            Share your stay details with us to confirm room availability and rates.
+        </p>
+
+        <form id="reservationForm" class="space-y-4">
+
+            <div>
+                <label for="preferredRoom" class="block text-xs font-bold mb-2">Preferred Room</label>
+
+                <input type="text" id="preferredRoom" readonly class="w-full border border-champagne bg-ivory px-3 py-3 text-sm">
+            </div>
+
+            <div id="reservationSummary" class="bg-ivory border border-champagne/70 p-3 text-xs leading-[1.9]"></div>
+
+            <div>
+                <label for="guestName" class="block text-xs font-bold mb-2">Your Name</label>
+
+                <input type="text" id="guestName" required autocomplete="name" placeholder="Full name"
+                       class="w-full border border-champagne bg-transparent px-3 py-3 text-sm">
+            </div>
+
+            <div>
+                <label for="guestMessage" class="block text-xs font-bold mb-2">Additional Requirements</label>
+
+                <textarea id="guestMessage" rows="3" placeholder="Optional message"
+                          class="w-full border border-champagne bg-transparent px-3 py-3 text-sm resize-y"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-burgundy text-white py-3.5 text-xs font-bold hover:bg-[#683c45] transition-colors">
+                <i class="fa-brands fa-whatsapp text-lg mr-2"></i>
+                Continue on WhatsApp
+            </button>
+
+            <a href="tel:+9779862775563" class="block text-center text-xs text-burgundy hover:underline">
+                Or call +977 986-2775563
+            </a>
+        </form>
+    </dialog>
+
+    <!-- Gallery lightbox -->
+    <dialog id="galleryDialog" aria-label="Photograph preview" class="m-auto max-w-[92vw] max-h-[92vh] bg-transparent overflow-visible">
+
+        <button type="button" data-close-dialog="galleryDialog" aria-label="Close photograph" class="absolute -top-9 right-0 text-white text-xl">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <img id="galleryPreview" alt="" class="max-w-full max-h-[82vh] object-contain">
+    </dialog>
+
+    <!-- JavaScript libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
